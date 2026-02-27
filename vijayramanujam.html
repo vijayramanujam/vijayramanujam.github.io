@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijay — Performance Marketer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Nav -->
+    <nav>
+        <a href="#" class="nav-logo">VIJAY <span>RAMANUJAM</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#services" onclick="closeMenu()">Services</a></li>
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#contact" class="nav-cta" onclick="closeMenu()">Hire Me</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid"></div>
+
+        <p class="hero-eyebrow">⚡ Performance Marketer & Web Builder — Available for Projects</p>
+
+        <h1 class="hero-title">
+            I TURN<br>
+            <span class="outline">AD SPEND</span><br>
+            INTO <span class="accent">REVENUE</span>
+        </h1>
+
+        <div class="hero-bottom">
+            <p class="hero-desc">
+                Google Ads · Meta Ads · Conversion-Driven Websites.<br>
+                3 years of building digital systems that actually make money, not just look good.
+            </p>
+            <div class="hero-stats">
+                <div>
+                    <div class="stat-num">4<span></span></div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div>
+                    <div class="stat-num">2.5<span>x</span></div>
+                    <div class="stat-label">Avg. ROAS Delivered</div>
+                </div>
+                <div>
+                    <div class="stat-num">20<span>+</span></div>
+                    <div class="stat-label">Campaigns Run</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-wrap">
+        <div class="marquee-track" id="marquee">
+            <div class="marquee-item"><span class="marquee-dot"></span> Google Ads</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Meta Ads</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Performance Marketing</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Landing Pages</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Lead Generation</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> E-commerce Growth</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> ROAS Optimization</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Conversion Rate Optimization</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Google Ads</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Meta Ads</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Performance Marketing</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Landing Pages</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Lead Generation</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> E-commerce Growth</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> ROAS Optimization</div>
+            <div class="marquee-item"><span class="marquee-dot"></span> Conversion Rate Optimization</div>
+        </div>
+    </div>
+
+    <!-- Services -->
+    <section class="section" id="services">
+        <p class="section-label reveal">Services</p>
+        <h2 class="section-title reveal">What I do<br>best</h2>
+
+        <div class="services-grid reveal">
+            <div class="service-card">
+                <div class="service-num">01</div>
+                <div class="service-icon">🎯</div>
+                <div class="service-name">Google Ads (PPC)</div>
+                <p class="service-desc">Search, Shopping, Performance Max, Display & YouTube campaigns built for maximum
+                    ROI. No fluff — just results backed by data.</p>
+                <div class="service-tags">
+                    <span class="tag">Search Ads</span>
+                    <span class="tag">Shopping</span>
+                    <span class="tag">PMax</span>
+                    <span class="tag">YouTube</span>
+                    <span class="tag">Display</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-num">02</div>
+                <div class="service-icon">📱</div>
+                <div class="service-name">Meta Ads</div>
+                <p class="service-desc">Facebook & Instagram campaigns that convert cold audiences into paying
+                    customers. Creative strategy + precise targeting = winning ads.</p>
+                <div class="service-tags">
+                    <span class="tag">Facebook</span>
+                    <span class="tag">Instagram</span>
+                    <span class="tag">Retargeting</span>
+                    <span class="tag">Lookalike</span>
+                    <span class="tag">Creatives</span>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-num">03</div>
+                <div class="service-icon">🌐</div>
+                <div class="service-name">Website Design & Dev</div>
+                <p class="service-desc">High-converting landing pages and business websites built to complement your ad
+                    campaigns and turn traffic into leads and sales.</p>
+                <div class="service-tags">
+                    <span class="tag">Landing Pages</span>
+                    <span class="tag">WordPress</span>
+                    <span class="tag">Webflow</span>
+                    <span class="tag">CRO</span>
+                    <span class="tag">Speed Optimization</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools -->
+    <div class="tools-section">
+        <p class="section-label reveal">My Stack</p>
+        <div class="tools-grid reveal">
+            <div class="tool-pill"><span class="dot"></span>Google Ads</div>
+            <div class="tool-pill"><span class="dot"></span>Meta Ads</div>
+            <div class="tool-pill"><span class="dot"></span>Google Analytics 4</div>
+            <div class="tool-pill"><span class="dot"></span>Google Tag Manager</div>
+            <div class="tool-pill"><span class="dot"></span>Python</div>
+            <div class="tool-pill"><span class="dot"></span>Django</div>
+            <div class="tool-pill"><span class="dot"></span>JavaScript</div>
+            <div class="tool-pill"><span class="dot"></span>Firebase</div>
+            <div class="tool-pill"><span class="dot"></span>Looker Studio</div>
+            <div class="tool-pill"><span class="dot"></span>WordPress</div>
+            <div class="tool-pill"><span class="dot"></span>Webflow</div>
+            <div class="tool-pill"><span class="dot"></span>Node.js</div>
+            <div class="tool-pill"><span class="dot"></span>React</div>
+            <div class="tool-pill"><span class="dot"></span>Express.js</div>
+            <div class="tool-pill"><span class="dot"></span>Semrush</div>
+        </div>
+    </div>
+
+
+
+    <!-- Results -->
+    <div class="results-section">
+        <p class="section-label reveal">By the Numbers</p>
+        <div class="results-grid reveal">
+            <div class="result-item">
+                <div class="result-num">2.5x</div>
+                <div class="result-label">Average ROAS Across Campaigns</div>
+            </div>
+            <div class="result-item">
+                <div class="result-num">15%</div>
+                <div class="result-label">Higher Qualified Leads for Clients</div>
+            </div>
+            <div class="result-item">
+                <div class="result-num">37%</div>
+                <div class="result-label">Avg. Improvement in Conversion Rate</div>
+            </div>
+            <div class="result-item">
+                <div class="result-num">4</div>
+                <div class="result-label">Satisfied Clients & Counting</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About -->
+    <div class="about-strip" id="about">
+        <div>
+            <p class="section-label reveal">About</p>
+            <h2 class="about-title reveal">Hi, I'm<br>Vijay <span>RAMANUJAM</span></h2>
+            <p class="about-body reveal">
+                I did my Bachelor's in Computer Science, and honestly, I was hooked on building websites long before I
+                ever thought about marketing. There was something about bringing an idea to life on a screen that just
+                clicked for me.<br><br>
+                Then I discovered digital marketing, and everything changed. I realised how much more powerful a
+                well built site becomes when it's backed by a smart ad strategy. The two together? That's where the real
+                magic happens.<br><br>
+                Now I combine both worlds: I build the product and drive the traffic. 3 years in, with hands-on
+                experience across Google Ads, Meta Ads, and a full dev stack (Python, Django, React, Node.js & more), I
+                help businesses grow without burning their budget.
+            </p>
+        </div>
+        <div class="about-right reveal">
+            <div class="about-fact">
+                <div class="fact-val">3+</div>
+                <div class="fact-label">Years in Performance Marketing</div>
+            </div>
+            <div class="about-fact">
+                <div class="fact-val">4</div>
+                <div class="fact-label">Satisfied Clients</div>
+            </div>
+            <div class="about-fact">
+                <div class="fact-val">20+</div>
+                <div class="fact-label">Campaigns Executed</div>
+            </div>
+            <div class="about-fact">
+                <div class="fact-val">Full</div>
+                <div class="fact-label">Stack: Ads + Dev</div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+        <div class="cta-bg"></div>
+        <p class="section-label" style="justify-content: center; margin-bottom: 16px; position: relative;">Let's Work
+            Together</p>
+        <h2 class="cta-title">READY TO<br>GROW?</h2>
+        <p class="cta-sub">Let's build a campaign that actually delivers. No fluff, no guesswork.</p>
+        <a href="mailto:vijayramanujam@duck.com" class="btn-primary">Get in Touch ↗</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo">VIJAY <span>RAMANUJAM</span></div>
+        <ul class="footer-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/iamramanujam/" target="_blank" rel="noopener" aria-label="LinkedIn"
+                class="footer-social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                </svg>
+            </a>
+            <a href="https://twitter.com/iamramanujam" target="_blank" rel="noopener" aria-label="Twitter/X"
+                class="footer-social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+            </a>
+            <a href="https://github.com/vijayramanujam" target="_blank" rel="noopener" aria-label="GitHub"
+                class="footer-social-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+            </a>
+        </div>
+        <p class="footer-copy">© 2026 Vijay. All rights reserved.</p>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>
